@@ -14,5 +14,6 @@ Advent of Code: [2024](https://github.com/hsan-gg/aoc-2024) · [2026](https://gi
 [CSES problem set](https://github.com/hsan-gg/cses-solutions) · [Project Euler](https://projecteuler.net/progress=hsan)
 
 **Achievements**  
+🥇 **1st place, Brain Layer – City Brain Convergence Challenge**, TSYP 14 (IEEE Computer Society, Dec 2026)  
 🥈 **2nd place, Green Hackathon**, Swedish-Tunisian Games and Innovation Days (Embassy of Sweden in Tunisia, Nov 2026)  
 Project: [TRASH PANIC!](https://github.com/hsan-gg/trash-panic)
