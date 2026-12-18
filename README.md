@@ -1,17 +1,16 @@
+### Hsan Ghorbel
+Telecommunications Engineering · Software Development · Cybersecurity · [LinkedIn](https://www.linkedin.com/in/hsan-ghorbel-847038287/)
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&autoplay=1">
-    <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExYXJpNXcybmlxM2V0ZnN4c2tianE5bDBpcXpmbzBuMjQyMGY3aWozMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Dg4TxjYikCpiGd7tYs/giphy.gif"  />
-  </a>
-</p>
+**Focus**
+Systems programming · Reverse engineering · Binary exploitation · Linux
 
-<h1 align="center">hi, i'm <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&autoplay=1">hsan</a>!</h1>
-<h3 align="center">welcome to my profile 👋</h3>
+**Selected work**
+[TRASH PANIC!](https://github.com/hsan-gg/trash-panic): Cross-platform co-op mobile game for Android, iOS and web. 2nd place, Green Hackathon.  
+[dotfiles](https://github.com/hsan-gg/dotfiles): Reproducible Arch Linux workstation with a CTF toolkit, managed with chezmoi.  
+[todo-cli](https://github.com/hsan-gg/todo-cli): Lightweight task manager for the terminal.
 
-<p align="center">i'm a student, developper and open to work</p>
+**Problem solving**
+[Advent of Code](https://github.com/hsan-gg/aoc-2024) (Rust) · [CSES](https://github.com/hsan-gg/cses-solutions) (C++) · [Project Euler](https://projecteuler.net/progress=hsan)
 
-<p align="center">
-  <strong><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&autoplay=1">Website</a></strong> |
-  <strong><a href="https://www.linkedin.com/in/hsan-ghorbel-847038287/">LinkedIn</a></strong> |
-  <strong><a href="https://projecteuler.net/progress=hsan">Project Euler</a></strong>
-</p>
+**Tools**
+`Rust` `C/C++` `Python` `Bash` `Ghidra` `gdb` `pwntools` `Docker` `Git`
