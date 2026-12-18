@@ -16,7 +16,7 @@ Problem solving: Advent of Code, CSES problem set, [Project Euler](https://proje
 
 **Achievements**  
 🥈 **2nd place, Green Hackathon**, Swedish-Tunisian Games and Innovation Days (Embassy of Sweden in Tunisia, Nov 2026)  
-Co-developed and pitched [TRASH PANIC!](https://github.com/hsan-gg/trash-panic), a 2-player online co-op mobile game that teaches recycling, composting and e-waste sorting. Built in Godot with a Cloudflare Workers backend for real-time matchmaking and relay, and a native Android plugin for 5G network detection, with cross-platform play on Android, iOS and web. Organized with Ericsson, Tunisie Telecom, Smart Tunisian Technoparks (S2T) and the Ministry of Communication Technologies.
+Project: [TRASH PANIC!](https://github.com/hsan-gg/trash-panic)
 
 **Currently**  
 Low-level exploitation on pwn.college, and systems programming in Rust
